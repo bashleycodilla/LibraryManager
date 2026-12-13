@@ -68,6 +68,7 @@ public class MainFrame extends JFrame{
         JButton searchBtn = new JButton("Search");
         JButton clearBtn = new JButton("Clear");
         searchBtn.addActionListener(e -> refreshTable(library.search(searchField.getText())));
+        searchField.addActionListener(e -> refreshTable(library.search(searchField.getText())));
         clearBtn.addActionListener(e -> {
             searchField.setText("");
             refreshTable(library.getAllItems());
