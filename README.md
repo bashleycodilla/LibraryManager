@@ -5,15 +5,14 @@ Name: Bashley Rovidel V. Codilla
 Section: CSIT - G7
 
 ## Overview
-This is the Java Swing desktop app I have built in IntelliJ IDEA to add book items in a personal library. I can add the titles, authors, date, and what kind of genre it is. I can also search and clear the books by title or author and I can also edit its rows and delete a row, and also to borrow and return the book details without the program crashing when someone enters invalid input for it.
-
+This is the Java Swing for a desktop app I have built in IntelliJ IDEA to help manage or organize some personal book collection. I can add the title of the book, can add the author os the book, can add the year of the book, and as well as the genre of the book. I can also search and clear the books by title or author and I can also edit its rows and delete a row, and it also lets the users borrow and return the books while checking for invalid inputs to avoid some errors.
 ## Features
-- It displays items in a table with the ID, Title, Author, Year, Genre, and the Status if its available or not.
-- It can add items using Title, Author, and Year text inputs and a Genre that can dropdown to a selection.
-- It can edit if a row is selected or delete it after asking for a confirmation.
-- Can search items by title or author and can also reset the table with the Clear button.
-- It can let you borrow an available book using a borrower's name and return the book to mark it available again.
-- It shows pop-up alerts for a blank title/author or the years outside 1450 to the current year, and it also shows the item details when double-clicking the row.
+- It displays books in a table with their ID, title, author, year, genre, and the availability of the book.
+- It allows the users of the app to add books by entering the title, author, year, and also selecting a genre.
+- It allows the users to edit selected books or delete them after a confirmation yes or no message.
+- Can search items by title or author and can also reset the table with the Clear button on the app.
+- It can borrow available books by entering the user's name and return the books when they're finished.
+- It shows a warning messages for an empty inputs and also invalid years. It can also let the users to double-click a row to view the book's details.
 
 ## How to Run the App
 1. Open the `LibraryManager` project in IntelliJ IDEA.
@@ -33,7 +32,8 @@ This is the Java Swing desktop app I have built in IntelliJ IDEA to add book ite
 ![App Screenshot](docs/screenshot.png)
 
 ## Reflection
-My reflection on this project is that it made me see that a
-program can be much cleaner when the UI code is separated from the logic and its data.The trickiest part for me is that dealing with invalid inputs and the table selection cases so nothing crashes when running my program. One challenge is that Keeping the table in sync with the adding, editing, searching, or sorting took me a bit of time into doing trials and errors for the mapping view rows to model rows when sorting is turned on, and making sure blank fields, non-number years, or clicking edit/delete/borrow without selecting a row shows a warning instead of throwing an exception.
+My reflection for this project is that it helped me understand how the different OOP concepts work together with a lot of files with parent classes in an actual application. At first though, I only knew these concepts from the codechum lessons or the review lessons, but applying them to my project Library Manager made them easier to understand these. I learned how the file LibraryItem can be the base for the Book and the Magazine, how private fields help protects the datas, and how methods like getDetails() can work differently depending on the object of it. I also understood how an interface like the Borrowable can be used to do actions that a book should like support it.
 
-I also got more comfortable with the java Swing layouts and committing to github for changes in my code for smaller steps in IntelliJ instead of doing everything it all the end. It helped me connect OOP ideas to real code like `LibraryItem` as an abstract with `getDetails()`, the `Book` and `Magazine` for also extending it, private fields with validation inside setters, calling `getDetails()` and also polymorphism on double-click, `Borrowable` for borrowing and returning, and keeping the `Library` separate from the `MainFrame`. I was testing and running all to check if there's something wrong and I also double -checked everything if it works.
+One of the challenging parts for me is that connecting the buttons and making sure every of the feature worked properly. There are times when I thought the code was already correct, but the app would not respond the way I expecting it to do and did some debugs for it. I had to check the methods of it, the event listeners, and also the table selections to find out what was missing for it. Handling some invalid inputs was also something that I had to make do of, especially when adding, editing, deleting, or borrowing some books. It took a lot of some testing for me and some adjustments before everything in the app  started working as I expected it to be working.
+
+Overall, I learned that there are still more about Java Swing and how to organize a project into different classes and its packages for a file. I also became more comfortable using the IntelliJ IDEA and GitHub to manage my changes. I already experienced GITHUB when I was 1st year because our professor before taught us on how to use it, commit in terminals and also how to make a repository for a project. This project taught me that programming is not just about writing some code codes and making it run. It also takes patience, testing, and understanding to be learned on how each part of the code or a program connects to some other codes or files of it.
