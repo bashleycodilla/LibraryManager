@@ -171,8 +171,15 @@ public class MainFrame extends JFrame{
             JOptionPane.showMessageDialog(this, "Select a row to delete.", "Selection Required", JOptionPane.WARNING_MESSAGE);
             return;
         }
-        String id = (String) tableModel.getValueAt(row, 0);
-        library.removeItemById(id);
+        int confirm = JOptionPane.showConfirmDialog(
+                this, "Delete this book?", "Confirm Delete",
+                JOptionPane.YES_NO_OPTION
+        );
+
+        if(confirm == JOptionPane.YES_OPTION){
+            String id = (String) tableModel.getValueAt(row, 0);
+            library.removeItemById(id);
+        }
         refreshTable(library.getAllItems());
     }
 
