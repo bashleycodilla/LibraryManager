@@ -12,7 +12,7 @@ public class Library{
     }
 
     public void addItem(LibraryItem item){
-        if(item != null){
+        if(item != null && findById(item.getId()) == null){
             items.add(item);
         }
     }
@@ -32,6 +32,7 @@ public class Library{
 
     public List<LibraryItem> search(String query){
         String q = query == null ? "" : query.trim().toLowerCase();
+
         List<LibraryItem> results = new ArrayList<>();
         for(LibraryItem item : items){
             boolean matchTitle = item.getTitle().toLowerCase().contains(q);
